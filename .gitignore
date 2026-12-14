@@ -1,0 +1,13 @@
+build_obj/
+build/
+out/
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+.vs/
+CMakeCache.txt
+CMakeFiles/
