@@ -37,14 +37,9 @@ BPeek v2.0 is a zero-dependency, native C++20 x64 Windows Explorer Thumbnail Pro
   - `BPeek.exe /status` — Show live registration diagnostics
   - `BPeek.exe /preview "<file>"` — Launch standalone Quick Viewer
 
-## Building
+## Download & Install
 
-Run `.\build.ps1` (supports MinGW-w64 `g++` and Visual Studio MSVC + CMake):
-
-```powershell
-.\build.ps1
-```
-
-Outputs:
-- `BPeek.exe` (self-contained installer & control center with embedded DLL)
-- `dist/PSDThumbnailHandler.dll` (native x64 COM handler)
+1. Download **`BPeek.exe`** from this repository.
+2. Run **`BPeek.exe`** (launches as Administrator).
+3. Toggle the formats you want on the right deck (`.psd`/`.psb`, `.tif`/`.tiff`, `.ai`, `.eps`, `.svg`, `.indd`) and click **`INSTALL`**.
+4. Click **`RELOAD EX`** if you want Windows Explorer to refresh existing thumbnails immediately.
