@@ -46,5 +46,5 @@ Run `.\build.ps1` (supports MinGW-w64 `g++` and Visual Studio MSVC + CMake):
 ```
 
 Outputs:
-- `dist/BPeek.exe` (self-contained installer & control center with embedded DLL)
+- `BPeek.exe` (self-contained installer & control center with embedded DLL)
 - `dist/PSDThumbnailHandler.dll` (native x64 COM handler)

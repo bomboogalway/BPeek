@@ -82,7 +82,7 @@ if ($gppBin) {
             (Join-Path $root "src/handler/preview_window.cpp"),
             (Join-Path $root "src/setup/main.cpp")
         )
-        $exeOut = "dist/BPeek.exe"
+        $exeOut = "BPeek.exe"
         Write-Host "[BPeek] Compiling BPeek.exe (embedding PSDThumbnailHandler.dll)..."
         & $gpp -std=c++20 -O2 -s -Wall -Wextra -DUNICODE -D_UNICODE -DNOMINMAX -mwindows -municode `
             $exeSrc $setupRes `
